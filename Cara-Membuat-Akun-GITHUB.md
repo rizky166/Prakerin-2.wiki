@@ -3,8 +3,7 @@ Welcome to the Prakerin-2 wiki!
 
 Oke teman - teman, terimakasih telah datang di GITHUB saya. Hari ini saya akan memberikan informasi bagaimana cara membuat akun GITHUB. Ikuti terus selengkapnya di GITHUB saya. 
 
-1. Langkah awal, kalian bisa terlebih dulu mendownload GITHUB di browser. Jika kalian tidak mau mendowloadnya, maka kalian bisa pergi ke website         
-   "github.com" untuk bisa membuat akunnya.
+1. Langkah awal, kalian bisa terlebih dulu mendownload GITHUB di browser. Jika kalian tidak mau mendowloadnya, maka kalian bisa pergi ke website       "github.com" untuk bisa membuat akunnya.
 
 2. Jika sudah berada dalam websitenya, maka langkah selanjutnya adalah masukkan "email" yang kalian gunakan
 
