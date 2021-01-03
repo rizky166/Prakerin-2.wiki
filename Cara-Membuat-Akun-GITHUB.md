@@ -48,8 +48,12 @@ Oke teman - teman, terimakasih telah datang di GITHUB saya. Hari ini saya akan m
 
 ![https://1.bp.blogspot.com/-zx1erpIMQbc/X9XgDKtSDvI/AAAAAAAAA2s/PHaGRMCYD0wkQvD24-8N7XZgG0vXHyG5ACLcBGAsYHQ/s146/10.png](https://1.bp.blogspot.com/-zx1erpIMQbc/X9XgDKtSDvI/AAAAAAAAA2s/PHaGRMCYD0wkQvD24-8N7XZgG0vXHyG5ACLcBGAsYHQ/s146/10.png)
 
+-
+
+-
+
+-
 
 
-FINISHHH...Nah, mudah bukan membuat akun GITHUB. 
-
-SELAMAT MENCOBA...
+NAHHH MUDAH BUKAN...
+SELAMAT MENCOBA.....
