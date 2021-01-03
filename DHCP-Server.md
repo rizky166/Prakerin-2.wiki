@@ -80,6 +80,13 @@ Jika sudah semua, mari kita lanjut ke pembahasannya.
 
 <div class="separator" style="clear: both;"><a href="https://1.bp.blogspot.com/-qSFBG6l04V8/X_HOiVvnRCI/AAAAAAAAA54/oRK4Zx0qP28aVMvyUMCY8N13_tR__cJXgCPcBGAYYCw/s0/12.png" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" data-original-height="466" data-original-width="373" src="https://1.bp.blogspot.com/-qSFBG6l04V8/X_HOiVvnRCI/AAAAAAAAA54/oRK4Zx0qP28aVMvyUMCY8N13_tR__cJXgCPcBGAYYCw/s0/12.png"/></a></div>
 
+-
+
+-
+
+-
+
+-
 
 
 NAHH MUDAH BUKANN...
