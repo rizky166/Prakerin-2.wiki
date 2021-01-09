@@ -162,6 +162,14 @@ Dalam bagian ini, kalian bisa tambahkan port yang baru untuk folder2 yang sudah 
 
 <div class="separator" style="clear: both;"><a href="https://1.bp.blogspot.com/-v4IvfSUXq8c/X_lXV19JD_I/AAAAAAAABAQ/b9G9QtMz96g0Z1JYkv4YvaATv3o_0BG1wCLcBGAsYHQ/s0/35.png" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" data-original-height="393" data-original-width="1365" src="https://1.bp.blogspot.com/-v4IvfSUXq8c/X_lXV19JD_I/AAAAAAAABAQ/b9G9QtMz96g0Z1JYkv4YvaATv3o_0BG1wCLcBGAsYHQ/s0/35.png"/></a></div>
 
+* 
+* 
+* 
+* 
+
+Nahhh mudah bukan...
+Selamat mencoba.....
+
 
 
 
