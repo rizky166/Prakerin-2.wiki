@@ -44,5 +44,18 @@ Jika sudah semua, mari kita lanjut ke pembahasannya.
 
 <div class="separator" style="clear: both;"><a href="https://1.bp.blogspot.com/-xm6pNxlDoNY/YAVHmkmzEHI/AAAAAAAABBc/j3tzB4S2zw0NUbJqA_M-nET1PXVY79sFQCLcBGAsYHQ/s0/9.png" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" data-original-height="230" data-original-width="471" src="https://1.bp.blogspot.com/-xm6pNxlDoNY/YAVHmkmzEHI/AAAAAAAABBc/j3tzB4S2zw0NUbJqA_M-nET1PXVY79sFQCLcBGAsYHQ/s0/9.png"/></a></div>
 
-10. Kita juga akan uji coba download file yang ada di dalam folder "khsya". Dengan cara, ketikkan pada browser kalian "ftp
+10. Kita juga akan uji coba download file yang ada di dalam folder "khsya". Dengan cara, ketikkan pada browser kalian "ftp://(ip)".
+
+<div class="separator" style="clear: both;"><a href="https://1.bp.blogspot.com/-eDaB99bVwEI/YAXNW7Q6ngI/AAAAAAAABCA/EXnSO7Z8JR8ZXHGCgcDUQnJVhmTIwkT2ACLcBGAsYHQ/s0/11.png" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" data-original-height="182" data-original-width="926" src="https://1.bp.blogspot.com/-eDaB99bVwEI/YAXNW7Q6ngI/AAAAAAAABCA/EXnSO7Z8JR8ZXHGCgcDUQnJVhmTIwkT2ACLcBGAsYHQ/s0/11.png"/></a></div>
+
+11. kemudian kalian download file tersebut.
+
+<div class="separator" style="clear: both;"><a href="https://1.bp.blogspot.com/-Q7X_tkimLbA/YAXNWxVDvDI/AAAAAAAABCE/hfAaP-VLI9UL8lolHJIle_nTpvE48ifoACLcBGAsYHQ/s0/12.png" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" data-original-height="660" data-original-width="438" src="https://1.bp.blogspot.com/-Q7X_tkimLbA/YAXNWxVDvDI/AAAAAAAABCE/hfAaP-VLI9UL8lolHJIle_nTpvE48ifoACLcBGAsYHQ/s0/12.png"/></a></div>
+
+* 
+* 
+* 
+* 
+
+Nahhh Mudah Bukan...
 
